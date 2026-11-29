@@ -356,8 +356,8 @@ function bloqueSinDato(lineas, magnitudes) {
           'El dato de origen vino incompleto: la cadena de opciones de SPX ' +
           'llegó vacía desde el proveedor. El sistema lo detectó y por eso no ' +
           'publica esos números, en vez de mostrar ceros como si fueran ' +
-          'mediciones. El resto de la lectura sigue siendo válido; el score ' +
-          'del día queda con un reparo, y está en el detalle.';
+          'mediciones. El resto de la lectura sigue siendo válido; el detalle ' +
+          'está abajo.';
 
   h += '<details class="det"><summary><span class="det-toggle"></span></summary>' +
        '<ul class="det-body">';
@@ -367,51 +367,14 @@ function bloqueSinDato(lineas, magnitudes) {
   return h + '</ul></details></div>';
 }
 
+/* 2026-11-28: el score de confluencia, su etiqueta, el VETO y las
+   divergencias del scorer YA NO SE PUBLICAN (el JSON schema 2 no los trae).
+   Queda sólo la bandera de dato —qué no se midió esta corrida—, arriba del
+   régimen y con peso de bandera. Sin banderas, no sale nada. Si llegara un
+   JSON viejo con score, se ignora igual. */
 function veredicto(v) {
-  if (!v) {
-    return '<div class="section-title">Veredicto</div>' +
-           '<div class="card">Esta corrida no publicó veredicto. ' + sinDato() + '</div>';
-  }
-  var h = '<div class="section-title">Veredicto</div>';
-
-  /* ARRIBA del score, con peso de bandera. El orden es el del brief: qué NO se
-     midió, después el estado del veto, después los desacuerdos. */
-  h += bloqueSinDato(v.estado_datos, v.magnitudes_sin_dato);
-  (v.estado_veto || []).forEach(function (l) {
-    h += '<div class="flag flag-veto"><span class="flag-label">VETO</span>' + esc(l) + '</div>';
-  });
-  (v.divergencias || []).forEach(function (l) {
-    h += '<div class="flag flag-div"><span class="flag-label">DIVERGENCIA</span>' +
-         esc(l) + '</div>';
-  });
-
-  var pct = v.score != null && v.max ? Math.max(0, Math.min(100, v.score / v.max * 100)) : 0;
-
-  /* EL NÚMERO NO LLEVA EL COLOR DEL BIAS. El score es una MAGNITUD —cuánta
-     confluencia hay— y el bias es una DIRECCIÓN: son dos ejes distintos y
-     pintarlos del mismo color los funde en uno. Un 110/124 bearish en rojo
-     gigante con la barra casi llena se lee como un medidor de alarma al tope,
-     cuando lo que dice es "señal fuerte". El número va neutro, la barra va
-     indigo de marca porque mide fuerza, y el color de dirección vive SOLO en
-     la etiqueta del bias, que es donde significa algo. */
-  var dir = /BEAR/i.test(v.bias || '') ? 'var(--put)'
-          : /BULL/i.test(v.bias || '') ? 'var(--call)' : 'var(--text-dim)';
-
-  h += '<div class="card"><div class="verdict">' +
-         '<div class="score">' +
-           (v.score == null ? sinDato() : esc(v.score)) +
-           '<span class="of">/' + esc(v.max || 124) + '</span></div>' +
-         '<div class="meta">' +
-           '<div class="label" style="color:' + dir + '">' +
-             (v.label ? esc(v.label) : sinDato()) + '</div>' +
-           '<div class="bias">Sesgo calculado: ' +
-             (v.bias ? esc(v.bias) : 'sin dato') + '</div>' +
-         '</div></div>' +
-         '<div class="gauge"><span style="width:' + pct.toFixed(1) + '%"></span></div>' +
-         '<div class="gauge-note">Confluencia medida, no dirección. ' +
-           'La dirección es el sesgo de arriba.</div>' +
-       '</div>';
-  return h;
+  if (!v) return '';
+  return bloqueSinDato(v.estado_datos, v.magnitudes_sin_dato);
 }
 
 function regimen(r) {
@@ -457,8 +420,8 @@ function acceso() {
     'están corriendo todos los días.</p>' +
     '<div class="tri">' +
       '<div class="tri-item"><div class="tri-h">Esta página</div>' +
-        '<div class="tri-t">Gratis y sin registro. Veredicto, régimen y ' +
-        'niveles, seis veces por sesión.</div>' +
+        '<div class="tri-t">Gratis y sin registro. Régimen y niveles, ' +
+        'en cada corrida de la sesión.</div>' +
         '<div class="tri-x">Abierta</div></div>' +
       '<div class="tri-item"><div class="tri-h">El indicador</div>' +
         '<div class="tri-t">Los mismos niveles dibujados en tu gráfico de ' +
@@ -472,7 +435,7 @@ function acceso() {
     '<div class="prep"><strong>En preparación — el webapp:</strong> GEX por ' +
     'strike con el perfil completo · flujo institucional (premium neto, delta ' +
     'imbalance, bloques) · volatilidad (VEX, CHEX, skew 25Δ, prima de riesgo) · ' +
-    'histórico de score sesión por sesión · alertas de cambio de régimen.</div>' +
+    'alertas de cambio de régimen.</div>' +
     '</div>';
 }
 
