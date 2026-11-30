@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "generated_at": "2026-11-30T10:31:45-05:00",
+ "generated_at": "2026-11-30T15:33:32-05:00",
  "sesion": "2026-11-30",
- "slot": "1030",
+ "slot": "1530",
  "frescura": {
   "artefacto_mas_viejo_min": 0.6,
   "dentro_de_ventana": true
@@ -13,12 +13,12 @@
  },
  "regimen": {
   "gex": {
-   "valor": 217747558.42409992,
+   "valor": 194482230.37619984,
    "signo": "positivo"
   },
-  "spot_spx": 7315.89990234375,
-  "zero_gamma": 7229.029322535282,
-  "distancia_pct": 1.19,
+  "spot_spx": 7354.89990234375,
+  "zero_gamma": 7253.409119989209,
+  "distancia_pct": 1.38,
   "vix": {
    "regimen": "backwardation",
    "desde": "tensión",
@@ -30,63 +30,63 @@
  "niveles": {
   "futuros": {
    "ES": {
-    "spot_estimado": 7326.58,
-    "pivote_zero_gamma": 7239.71,
-    "em_1sigma": "188.30",
-    "iv": "23.59",
+    "spot_estimado": 7365.35,
+    "pivote_zero_gamma": 7263.86,
+    "em_1sigma": "152.87",
+    "iv": "19.05",
     "expiry": "2026-12-02",
-    "ts": "2026-11-30 10:31",
+    "ts": "2026-11-30 15:32",
     "formato": "tres_bloques",
     "resistencias": [
-     "EM +1σ 7,514.88",
-     "Max GEX 7,465.68",
-     "Call wall 7,460.68"
+     "EM +1σ 7,518.22",
+     "Max GEX 7,465.45",
+     "Call wall 7,460.45"
     ],
     "soportes": [
-     "Put wall 7,185.68",
-     "EM −1σ 7,138.28"
+     "EM −1σ 7,212.48",
+     "Put wall 7,185.45"
     ],
     "banderas": null,
     "basis": {
-     "valor": 10.68,
+     "valor": 10.45,
      "contrato": "ESZ6",
      "fuera_de_rango": null,
      "rth_warning": false,
      "estado": "hoy",
      "fuente": "aligned_rth",
-     "measured_at": "2026-11-30T10:20:00-05:00",
-     "procedencia": "medido en la sesión (RTH 10:20)",
+     "measured_at": "2026-11-30T15:20:00-05:00",
+     "procedencia": "medido en la sesión (RTH 15:20)",
      "desactualizado": null,
      "no_medido": null
     },
     "origen_sin_dato": false
    },
    "NQ": {
-    "spot_estimado": 26951.09,
-    "pivote_zero_gamma": 27008.3,
-    "em_1sigma": "1015.83",
-    "iv": "34.55",
+    "spot_estimado": 27126.04,
+    "pivote_zero_gamma": 26954.62,
+    "em_1sigma": "905.91",
+    "iv": "30.61",
     "expiry": "2026-12-02",
-    "ts": "2026-11-30 10:31",
+    "ts": "2026-11-30 15:32",
     "formato": "tres_bloques",
     "resistencias": [
-     "EM +1σ 27,966.92",
-     "Call wall 27,165.53"
+     "EM +1σ 28,032.16",
+     "Call wall 27,164.94"
     ],
     "soportes": [
-     "EM −1σ 25,935.26",
-     "Max GEX / Put wall 25,930.74"
+     "EM −1σ 26,219.93",
+     "Max GEX / Put wall 25,930.17"
     ],
     "banderas": null,
     "basis": {
-     "valor": 41.1599,
+     "valor": 41.159,
      "contrato": "NQZ6",
      "fuera_de_rango": null,
      "rth_warning": false,
      "estado": "hoy",
      "fuente": "aligned_rth",
-     "measured_at": "2026-11-30T10:20:00-05:00",
-     "procedencia": "medido en la sesión (RTH 10:20)",
+     "measured_at": "2026-11-30T15:20:00-05:00",
+     "procedencia": "medido en la sesión (RTH 15:20)",
      "desactualizado": null,
      "no_medido": null
     },
@@ -95,35 +95,35 @@
   },
   "tickers": {
    "SPX": {
-    "spot": 7315.89990234375,
-    "zero_gamma": 7229.029322535282,
+    "spot": 7354.89990234375,
+    "zero_gamma": 7253.409119989209,
     "call_wall": 7450.0,
     "put_wall": 7175.0,
-    "expected_move_1sigma": 188.30248552823102,
-    "em_superior": 7504.202387871981,
-    "em_inferior": 7127.597416815519,
+    "expected_move_1sigma": 152.87346294560072,
+    "em_superior": 7507.77336528935,
+    "em_inferior": 7202.02643939815,
     "expiry": "2026-12-02",
     "sin_dato": false
    },
    "SPY": {
-    "spot": 730.02001953125,
-    "zero_gamma": 708.151843136007,
+    "spot": 733.9400024414062,
+    "zero_gamma": 707.9249604922469,
     "call_wall": 740.0,
     "put_wall": 700.0,
-    "expected_move_1sigma": 18.542919076485948,
-    "em_superior": 748.562938607736,
-    "em_inferior": 711.477100454764,
+    "expected_move_1sigma": 15.575447082301729,
+    "em_superior": 749.515449523708,
+    "em_inferior": 718.3645553591045,
     "expiry": "2026-12-02",
     "sin_dato": false
    },
    "QQQ": {
-    "spot": 654.7899780273438,
-    "zero_gamma": 656.1755833191756,
+    "spot": 659.0549926757812,
+    "zero_gamma": 654.8914213174758,
     "call_wall": 660.0,
     "put_wall": 630.0,
-    "expected_move_1sigma": 24.683709824745982,
-    "em_superior": 679.4736878520897,
-    "em_inferior": 630.1062682025978,
+    "expected_move_1sigma": 22.011282157337135,
+    "em_superior": 681.0662748331184,
+    "em_inferior": 637.0437105184441,
     "expiry": "2026-12-02",
     "sin_dato": false
    }
