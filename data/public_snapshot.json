@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "generated_at": "2026-12-15T08:25:20-05:00",
+ "generated_at": "2026-12-15T08:34:38-05:00",
  "sesion": "2026-12-15",
  "slot": "0830",
  "frescura": {
-  "artefacto_mas_viejo_min": 1.6,
+  "artefacto_mas_viejo_min": 1.4,
   "dentro_de_ventana": true
  },
  "veredicto": {
@@ -17,7 +17,7 @@
    "signo": "negativo"
   },
   "spot_spx": 6984.580078125,
-  "zero_gamma": 7138.744215981787,
+  "zero_gamma": 7139.0229979587275,
   "distancia_pct": -2.21,
   "vix": {
    "regimen": "backwardation",
@@ -31,16 +31,16 @@
   "futuros": {
    "ES": {
     "spot_estimado": 7051.1,
-    "pivote_zero_gamma": 7205.26,
+    "pivote_zero_gamma": 7205.54,
     "em_1sigma": "183.89",
     "iv": "24.13",
     "expiry": "2026-12-17",
-    "ts": "2026-12-15 08:23",
+    "ts": "2026-12-15 08:33",
     "formato": "lista_plana",
     "niveles_por_precio": [
      "Call wall 7,281.52",
      "EM +1σ 7,234.99",
-     "Zero Gamma / Vol trigger 7,205.26",
+     "Zero Gamma / Vol trigger 7,205.54",
      "Max GEX 7,066.52",
      "Put wall 6,966.52",
      "EM −1σ 6,867.21",
@@ -65,11 +65,11 @@
    },
    "NQ": {
     "spot_estimado": 26235.94,
-    "pivote_zero_gamma": 26292.41,
+    "pivote_zero_gamma": 26272.48,
     "em_1sigma": "1143.62",
     "iv": "39.95",
     "expiry": "2026-12-17",
-    "ts": "2026-12-15 08:23",
+    "ts": "2026-12-15 08:33",
     "formato": "tres_bloques",
     "resistencias": [
      "EM +1σ 27,379.56",
@@ -98,7 +98,7 @@
   "tickers": {
    "SPX": {
     "spot": 6984.580078125,
-    "zero_gamma": 7138.744215981787,
+    "zero_gamma": 7139.0229979587275,
     "call_wall": 7215.0,
     "put_wall": 6900.0,
     "expected_move_1sigma": 183.8899436736749,
@@ -109,7 +109,7 @@
    },
    "SPY": {
     "spot": 697.4299926757812,
-    "zero_gamma": 701.7611144178895,
+    "zero_gamma": 701.9027945781213,
     "call_wall": 710.0,
     "put_wall": 678.0,
     "expected_move_1sigma": 18.30105211607876,
@@ -120,7 +120,7 @@
    },
    "QQQ": {
     "spot": 631.7999877929688,
-    "zero_gamma": 633.1579521346302,
+    "zero_gamma": 632.6774617723148,
     "call_wall": 642.0,
     "put_wall": 625.0,
     "expected_move_1sigma": 27.539544562364647,
