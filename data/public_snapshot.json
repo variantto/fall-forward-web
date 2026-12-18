@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "generated_at": "2026-12-18T08:33:35-05:00",
+ "generated_at": "2026-12-18T09:37:00-05:00",
  "sesion": "2026-12-18",
- "slot": "0830",
+ "slot": "0935",
  "frescura": {
-  "artefacto_mas_viejo_min": 0.8,
+  "artefacto_mas_viejo_min": 0.6,
   "dentro_de_ventana": true
  },
  "veredicto": {
@@ -13,12 +13,12 @@
  },
  "regimen": {
   "gex": {
-   "valor": 485416823.02525085,
+   "valor": 524941218.16696227,
    "signo": "positivo"
   },
-  "spot_spx": 7196.60009765625,
-  "zero_gamma": 7095.693609892703,
-  "distancia_pct": 1.4,
+  "spot_spx": 7197.5400390625,
+  "zero_gamma": 7091.244973711335,
+  "distancia_pct": 1.48,
   "vix": {
    "regimen": "backwardation",
    "desde": "tensión",
@@ -30,23 +30,23 @@
  "niveles": {
   "futuros": {
    "ES": {
-    "spot_estimado": 7263.71,
-    "pivote_zero_gamma": 7162.8,
-    "em_1sigma": "189.47",
-    "iv": "24.13",
+    "spot_estimado": 7264.65,
+    "pivote_zero_gamma": 7158.35,
+    "em_1sigma": "119.29",
+    "iv": "15.19",
     "expiry": "2026-12-22",
-    "ts": "2026-12-18 08:32",
+    "ts": "2026-12-18 09:36",
     "formato": "lista_plana",
     "niveles_por_precio": [
-     "EM +1σ 7,453.18",
+     "EM +1σ 7,383.94",
      "Call wall / Max GEX 7,292.11",
      "Put wall 7,217.11",
-     "Zero Gamma / Vol trigger 7,162.80",
-     "EM −1σ 7,074.24",
-     "(spot estimado 7,263.71)"
+     "Zero Gamma / Vol trigger 7,158.35",
+     "EM −1σ 7,145.36",
+     "(spot estimado 7,264.65)"
     ],
     "banderas": [
-     "ESTRUCTURA RARA: el put wall (7,217.11) está ARRIBA del zero gamma (7,162.80) — el soporte de gamma queda por encima del pivote de régimen",
+     "ESTRUCTURA RARA: el put wall (7,217.11) está ARRIBA del zero gamma (7,158.35) — el soporte de gamma queda por encima del pivote de régimen",
      "EL PIVOTE NO QUEDA EN EL MEDIO: el zero gamma no separa resistencias de soportes, así que el formato de tres bloques ordenaría mal. Los niveles van en lista plana por precio descendente."
     ],
     "basis": {
@@ -64,24 +64,24 @@
     "origen_sin_dato": false
    },
    "NQ": {
-    "spot_estimado": 27702.43,
-    "pivote_zero_gamma": 26086.91,
-    "em_1sigma": "1207.49",
-    "iv": "39.95",
+    "spot_estimado": 27598.65,
+    "pivote_zero_gamma": 26194.42,
+    "em_1sigma": "592.74",
+    "iv": "19.69",
     "expiry": "2026-12-22",
-    "ts": "2026-12-18 08:32",
+    "ts": "2026-12-18 09:36",
     "formato": "lista_plana",
     "niveles_por_precio": [
-     "EM +1σ 28,909.91",
+     "EM +1σ 28,191.40",
      "Call wall 28,101.32",
      "Max GEX 27,395.68",
-     "Put wall 26,980.59",
-     "EM −1σ 26,494.94",
-     "Zero Gamma / Vol trigger 26,086.91",
-     "(spot estimado 27,702.43)"
+     "Put wall 27,188.13",
+     "EM −1σ 27,005.91",
+     "Zero Gamma / Vol trigger 26,194.42",
+     "(spot estimado 27,598.65)"
     ],
     "banderas": [
-     "ESTRUCTURA RARA: el put wall (26,980.59) está ARRIBA del zero gamma (26,086.91) — el soporte de gamma queda por encima del pivote de régimen",
+     "ESTRUCTURA RARA: el put wall (27,188.13) está ARRIBA del zero gamma (26,194.42) — el soporte de gamma queda por encima del pivote de régimen",
      "EL PIVOTE NO QUEDA EN EL MEDIO: el zero gamma no separa resistencias de soportes, así que el formato de tres bloques ordenaría mal. Los niveles van en lista plana por precio descendente."
     ],
     "basis": {
@@ -101,35 +101,35 @@
   },
   "tickers": {
    "SPX": {
-    "spot": 7196.60009765625,
-    "zero_gamma": 7095.693609892703,
+    "spot": 7197.5400390625,
+    "zero_gamma": 7091.244973711335,
     "call_wall": 7225.0,
     "put_wall": 7150.0,
-    "expected_move_1sigma": 189.47200430054076,
-    "em_superior": 7386.072101956791,
-    "em_inferior": 7007.128093355709,
+    "expected_move_1sigma": 119.28950056810021,
+    "em_superior": 7316.8295396306,
+    "em_inferior": 7078.2505384944,
     "expiry": "2026-12-22",
     "sin_dato": false
    },
    "SPY": {
-    "spot": 719.1400146484375,
-    "zero_gamma": 696.9596002493756,
+    "spot": 716.510009765625,
+    "zero_gamma": 697.2221247955342,
     "call_wall": 725.0,
     "put_wall": 710.0,
-    "expected_move_1sigma": 18.870738317898738,
-    "em_superior": 738.0107529663362,
-    "em_inferior": 700.2692763305388,
+    "expected_move_1sigma": 12.01590500973032,
+    "em_superior": 728.5259147753553,
+    "em_inferior": 704.4941047558947,
     "expiry": "2026-12-22",
     "sin_dato": false
    },
    "QQQ": {
-    "spot": 667.3900146484375,
-    "zero_gamma": 628.4735034633761,
+    "spot": 664.8900146484375,
+    "zero_gamma": 631.0588699212294,
     "call_wall": 677.0,
-    "put_wall": 650.0,
-    "expected_move_1sigma": 29.09087908198973,
-    "em_superior": 696.4808937304273,
-    "em_inferior": 638.2991355664477,
+    "put_wall": 655.0,
+    "expected_move_1sigma": 14.284198734390891,
+    "em_superior": 679.1742133828284,
+    "em_inferior": 650.6058159140466,
     "expiry": "2026-12-22",
     "sin_dato": false
    }
@@ -140,7 +140,7 @@
   "PM": null
  },
  "stale_flags": {
-  "flow_stale": true,
+  "flow_stale": false,
   "spot_sintetico": false,
   "iv_sintetica": false,
   "zero_gamma_fuera_de_span": false,
