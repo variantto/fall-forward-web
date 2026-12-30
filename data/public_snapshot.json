@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "generated_at": "2026-12-30T15:31:43-05:00",
+ "generated_at": "2026-12-30T16:05:52-05:00",
  "sesion": "2026-12-30",
- "slot": "1530",
+ "slot": "1605",
  "frescura": {
-  "artefacto_mas_viejo_min": 0.6,
+  "artefacto_mas_viejo_min": 0.7,
   "dentro_de_ventana": true
  },
  "veredicto": {
@@ -13,12 +13,12 @@
  },
  "regimen": {
   "gex": {
-   "valor": 227285372.87163734,
+   "valor": 288761192.0119214,
    "signo": "positivo"
   },
-  "spot_spx": 7321.49,
-  "zero_gamma": 7313.344481417673,
-  "distancia_pct": 0.11,
+  "spot_spx": 7331.44,
+  "zero_gamma": 7319.480702284097,
+  "distancia_pct": 0.16,
   "vix": {
    "regimen": "backwardation",
    "desde": "tensión",
@@ -30,21 +30,21 @@
  "niveles": {
   "futuros": {
    "ES": {
-    "spot_estimado": 7381.04,
-    "pivote_zero_gamma": 7372.89,
-    "em_1sigma": "84.44",
-    "iv": "10.57",
+    "spot_estimado": 7390.99,
+    "pivote_zero_gamma": 7379.03,
+    "em_1sigma": "84.15",
+    "iv": "10.52",
     "expiry": "2027-01-04",
-    "ts": "2026-12-30 15:31",
+    "ts": "2026-12-30 16:05",
     "formato": "tres_bloques",
     "resistencias": [
      "Max GEX 7,509.55",
-     "EM +1σ 7,465.48",
+     "EM +1σ 7,475.14",
      "Call wall 7,459.55"
     ],
     "soportes": [
      "Put wall 7,359.55",
-     "EM −1σ 7,296.60"
+     "EM −1σ 7,306.84"
     ],
     "banderas": null,
     "basis": {
@@ -62,21 +62,21 @@
     "origen_sin_dato": false
    },
    "NQ": {
-    "spot_estimado": 27762.51,
-    "pivote_zero_gamma": 27676.14,
-    "em_1sigma": "465.46",
-    "iv": "15.36",
+    "spot_estimado": 27797.88,
+    "pivote_zero_gamma": 27689.43,
+    "em_1sigma": "461.73",
+    "iv": "15.22",
     "expiry": "2027-01-04",
-    "ts": "2026-12-30 15:31",
+    "ts": "2026-12-30 16:05",
     "formato": "tres_bloques",
     "resistencias": [
      "Max GEX 28,567.20",
-     "Call wall 28,235.03",
-     "EM +1σ 28,227.97"
+     "EM +1σ 28,259.53",
+     "Call wall 28,235.03"
     ],
     "soportes": [
      "Put wall 27,404.59",
-     "EM −1σ 27,297.04"
+     "EM −1σ 27,336.07"
     ],
     "banderas": null,
     "basis": {
@@ -96,35 +96,35 @@
   },
   "tickers": {
    "SPX": {
-    "spot": 7321.49,
-    "zero_gamma": 7313.344481417673,
+    "spot": 7331.44,
+    "zero_gamma": 7319.480702284097,
     "call_wall": 7400.0,
     "put_wall": 7300.0,
-    "expected_move_1sigma": 84.43739334756994,
-    "em_superior": 7405.92739334757,
-    "em_inferior": 7237.05260665243,
+    "expected_move_1sigma": 84.15218201948677,
+    "em_superior": 7415.592182019486,
+    "em_inferior": 7247.287817980513,
     "expiry": "2027-01-04",
     "sin_dato": false
    },
    "SPY": {
-    "spot": 729.0,
-    "zero_gamma": 734.7919037971194,
+    "spot": 729.8464,
+    "zero_gamma": 734.7867885519722,
     "call_wall": 735.0,
-    "put_wall": 725.0,
-    "expected_move_1sigma": 8.6937680143184,
-    "em_superior": 737.6937680143184,
-    "em_inferior": 720.3062319856816,
+    "put_wall": 729.0,
+    "expected_move_1sigma": 8.608302523714261,
+    "em_superior": 738.4547025237143,
+    "em_inferior": 721.2380974762857,
     "expiry": "2027-01-04",
     "sin_dato": false
    },
    "QQQ": {
-    "spot": 668.62,
-    "zero_gamma": 666.5415922512574,
+    "spot": 669.4718,
+    "zero_gamma": 666.8632274612747,
     "call_wall": 680.0,
     "put_wall": 660.0,
-    "expected_move_1sigma": 11.205492155104452,
-    "em_superior": 679.8254921551045,
-    "em_inferior": 657.4145078448955,
+    "expected_move_1sigma": 11.11750407878226,
+    "em_superior": 680.5893040787823,
+    "em_inferior": 658.3542959212177,
     "expiry": "2027-01-04",
     "sin_dato": false
    }
